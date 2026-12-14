@@ -35,9 +35,9 @@ jobs:
             "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
           mkdir docs
           git -C "$source_repo" archive FETCH_HEAD:docs | tar -x -C docs
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
         id: deployment
