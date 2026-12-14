@@ -20,4 +20,4 @@ Chaque PDF contient 25 QCM, avec une seule bonne réponse par question. Vise 15 
 
 ## Mettre à jour le site
 
-Après une modification de [la banque de questions](../Questions-Reponses-Web.txt), lance `python3 quiz/build-site-data.py` depuis la racine du dépôt. Le site GitHub Pages est publié depuis le dossier `docs` de la branche `main`.
+Après une modification de [la banque de questions](../Questions-Reponses-Web.txt), lance `python3 quiz/build-site-data.py` depuis la racine du dépôt. GitHub Actions publie le dossier `docs` quand il est modifié sur la branche `main`.
