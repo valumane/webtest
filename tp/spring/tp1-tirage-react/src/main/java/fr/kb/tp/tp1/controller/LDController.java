@@ -1,73 +1,48 @@
 package fr.kb.tp.tp1.controller;
 
-import fr.kb.tp.tp1.model.*;
+import fr.kb.tp.tp1.model.GroupeSujet;
 import fr.kb.tp.tp1.repository.GroupeRepository;
 import fr.kb.tp.tp1.repository.GroupeSujetRepository;
 import fr.kb.tp.tp1.repository.SujetRepository;
-import fr.kb.tp.tp1.repository.UserRepository;
-import org.springframework.security.core.context.SecurityContextHolder;
+import java.util.List;
+import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
-
-import java.util.List;
-import java.util.Optional;
-import java.util.Random;
+import org.springframework.web.server.ResponseStatusException;
 
 @RestController
 public class LDController {
+    private final GroupeRepository groupes;
+    private final SujetRepository sujets;
+    private final GroupeSujetRepository tirages;
 
-
-    private final GroupeRepository groupeRepository;
-
-    private final SujetRepository sujetRepository;
-
-    private final GroupeSujetRepository groupeSujetRepository;
-    private final UserRepository userRepository;
-
-    public LDController(GroupeRepository groupeRepository, SujetRepository sujetRepository, GroupeSujetRepository groupeSujetRepository, UserRepository userRepository) {
-        this.groupeRepository = groupeRepository;
-        this.sujetRepository = sujetRepository;
-        this.groupeSujetRepository = groupeSujetRepository;
-        this.userRepository = userRepository;
+    public LDController(GroupeRepository groupes, SujetRepository sujets, GroupeSujetRepository tirages) {
+        this.groupes = groupes;
+        this.sujets = sujets;
+        this.tirages = tirages;
     }
-
 
     @GetMapping("/api/message")
     public String message() {
-        return "ma chaine de caractere";
+        // TODO : renvoyer un message de test.
+        throw new ResponseStatusException(HttpStatus.NOT_IMPLEMENTED);
+        return "message test";
     }
-
-
-    //end point de restitution de cette structure
 
     @GetMapping("/api/tirages")
     public List<GroupeSujet> tirages() {
-        List<GroupeSujet> tirages = groupeSujetRepository.findAll();
-        return tirages;
+        // TODO : récupérer les associations enregistrées et les renvoyer en JSON.
+        throw new ResponseStatusException(HttpStatus.NOT_IMPLEMENTED);
+
     }
 
-    //endpoint de maj
     @PostMapping("/api/tirages")
     public void addTirage() {
-        List<GroupeSujet> tirages = groupeSujetRepository.findAll();
+        // TODO : déterminer le groupe concerné, tirer un sujet disponible et enregistrer l’association.
+        // TODO : choisir les réponses HTTP pour un tirage réussi et les cas d’erreur.
+        throw new ResponseStatusException(HttpStatus.NOT_IMPLEMENTED);
 
-        List<Sujet> disponibles = sujetRepository.findSujetLibre();
-
-        int idGroupe = tirages.size() + 1 - disponibles.size();
-        Optional<Groupe> byId = groupeRepository.findById(idGroupe);
-
-
-        byId.ifPresent((groupe)->{
-        Sujet sujet = disponibles.get(new Random().nextInt(disponibles.size()));
-            GroupeSujet gS = new GroupeSujet();
-            GroupeSujetId id = new GroupeSujetId();
-            id.setGroupe(groupe);
-            id.setSujet(sujet);
-
-            gS.setId(id);
-            groupeSujetRepository.save(gS);
-        });
-
+        
     }
 }

@@ -4,6 +4,6 @@ import App from './App';
 
 createRoot(document.getElementById('root')).render(
     <StrictMode>
-        <App message="Hello World!"/>
+        <App />
     </StrictMode>,
 );

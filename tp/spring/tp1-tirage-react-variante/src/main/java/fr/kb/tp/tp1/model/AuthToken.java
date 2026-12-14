@@ -4,7 +4,7 @@ package fr.kb.tp.tp1.model;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.ManyToOne;
-import jakarta.persistence.OneToMany;
+import java.util.Date;
 
 @Entity
 public class AuthToken {
@@ -15,6 +15,9 @@ public class AuthToken {
     private Utilisateur user;
 
     private Date expirationDate;
+
+    protected AuthToken() {
+    }
 
     public AuthToken(String id, Utilisateur user, Date expirationDate) {
         this.id = id;

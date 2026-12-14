@@ -1,13 +1,14 @@
 package fr.kb.tp.tp1.controller;
 
 import fr.kb.tp.tp1.modele.Content;
-import fr.kb.tp.tp1.modele.AppUser;
 import fr.kb.tp.tp1.repository.AppUserRepository;
 import java.security.Principal;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.server.ResponseStatusException;
 
 @Controller
 public class PageController {
@@ -26,18 +27,13 @@ public class PageController {
 
     @GetMapping("/tirage")
     public String pageTirage(Principal principal, Model model) {
-        AppUser user = users.findByUsername(principal.getName()).orElseThrow();
-        model.addAttribute("username", user.getUsername());
-        model.addAttribute("groupe", user.getGroupe());
-        model.addAttribute("tirage", content.getTirage(user.getGroupe()).orElse(null));
-        model.addAttribute("restants", content.getRestants());
+        // TODO : transmettre le groupe et le résultat éventuel à la vue Thymeleaf.
         return "tirage";
     }
 
     @PostMapping("/tirage")
     public String faireTirage(Principal principal) {
-        AppUser user = users.findByUsername(principal.getName()).orElseThrow();
-        content.tirerPourGroupe(user.getGroupe());
-        return "redirect:/tirage";
+        // TODO : lancer le tirage du groupe connecté puis revenir à la page de résultat.
+        throw new ResponseStatusException(HttpStatus.NOT_IMPLEMENTED);
     }
 }

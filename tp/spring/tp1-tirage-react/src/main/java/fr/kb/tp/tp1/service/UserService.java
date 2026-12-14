@@ -1,29 +1,21 @@
 package fr.kb.tp.tp1.service;
 
-import fr.kb.tp.tp1.model.Utilisateur;
 import fr.kb.tp.tp1.repository.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
-import org.springframework.stereotype.Service;
 
-import java.util.Objects;
-
-@Service
+// TODO : déclarer le service Spring une fois la recherche d’un utilisateur implémentée.
 public class UserService implements UserDetailsService {
+    private final UserRepository utilisateurs;
 
-    private final UserRepository userRepository;
-
-    public UserService(UserRepository userRepository) {
-        this.userRepository = userRepository;
+    public UserService(UserRepository utilisateurs) {
+        this.utilisateurs = utilisateurs;
     }
 
     @Override
-    public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
-        Objects.requireNonNull(username);
-        Utilisateur user = userRepository.findById(username)
-                .orElseThrow(() -> new UsernameNotFoundException("User not found"));
-        return user;
+    public UserDetails loadUserByUsername(String username) {
+        // TODO : charger les informations d’authentification depuis le repository.
+        throw new UsernameNotFoundException(username);
     }
-
 }

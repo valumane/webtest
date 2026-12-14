@@ -4,6 +4,7 @@ import fr.kb.tp.tp1.modele.Content;
 import fr.kb.tp.tp1.modele.Tirage;
 import java.util.HashSet;
 import java.util.Set;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -19,6 +20,7 @@ class ContentIntegrationTest {
     @Autowired Content content;
 
     @Test
+    @Disabled("À activer après avoir implémenté Content")
     void douzeGroupesRepartisSansDoublonsEtUnTirageStable() {
         Set<Integer> sujets = new HashSet<>();
         for (int groupe = 1; groupe <= 12; groupe++) {
