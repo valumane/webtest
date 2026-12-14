@@ -24,11 +24,17 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v6
-        with:
-          sparse-checkout: docs
-          submodules: false
-          persist-credentials: false
+      - name: Extraire le site
+        shell: bash
+        run: |
+          # Le dépôt contient un sous-module sans configuration. Git archive
+          # extrait directement docs sans devoir initialiser les sous-modules.
+          source_repo="$RUNNER_TEMP/quiz-source"
+          git init --quiet --bare "$source_repo"
+          git -C "$source_repo" fetch --depth=1 --no-recurse-submodules \
+            "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          mkdir docs
+          git -C "$source_repo" archive FETCH_HEAD:docs | tar -x -C docs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
