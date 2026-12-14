@@ -1,5 +1,7 @@
 # TP d'entraînement : Bibliothèque (Node.js + Express + React/Vite)
 
+[Jouer aux quiz de révision web](https://valumane.github.io/webtest/)
+
 **Simulation d'examen — durée : 2 heures** — mêmes conditions que le TP noté : documents de cours autorisés, pas d'IA générative.
 
 ## Objectif

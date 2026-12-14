@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Révise le développement web avec des quiz interactifs et des corrigés expliqués.">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Quiz Web · Révision interactive</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>Quiz<span class="brand-accent">Web</span></span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a class="header-link" href="#catalogue">Tous les quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <section class="view-message" id="notice" aria-live="polite">
+      <p>Chargement des quiz…</p>
+    </section>
+    <noscript><p>Active JavaScript pour répondre aux quiz.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Quiz Web · Révision interactive</span>
+      <a href="https://github.com/valumane/webtest">Sources sur GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+
+  <template id="catalog-template">
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-content">
+        <p class="hero-kicker">Développement web</p>
+        <h1 id="home-title" tabindex="-1">Révise le web,<br><em>un quiz à la fois.</em></h1>
+        <p class="hero-copy">HTML, JavaScript, React ou encore Express. Entraîne-toi à ton rythme, avec une explication après chaque réponse.</p>
+        <div class="hero-actions">
+          <a class="button button-lime" id="featured-quiz" href="#quiz/blanc">Commencer le quiz blanc</a>
+          <button class="button button-hero" id="random-quiz" type="button">Quiz au hasard</button>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-stack"></div>
+        <div class="art-card">
+          <div class="art-top"><span></span><i></i><i></i><i></i></div>
+          <div class="art-question"><span></span><span></span></div>
+          <div class="art-answer"><b>A</b><span></span></div>
+          <div class="art-answer art-chosen"><b>B</b><span></span><strong>✓</strong></div>
+          <div class="art-answer"><b>C</b><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <dl class="stats" aria-label="Le catalogue en chiffres">
+      <div><dt>quiz à jouer</dt><dd id="total-quizzes"></dd></div>
+      <div><dt>questions corrigées</dt><dd id="total-questions"></dd></div>
+      <div><dt>quiz terminés</dt><dd id="total-completed"></dd></div>
+    </dl>
+
+    <section id="catalogue" class="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <h2 id="catalog-title" tabindex="-1">Choisis ton quiz</h2>
+        <label class="search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="sr-only">Rechercher par thème ou numéro</span>
+          <input id="quiz-search" type="search" placeholder="Rechercher un quiz…" autocomplete="off">
+        </label>
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Filtrer par série"></div>
+      <p id="match-count" class="match-count" role="status"></p>
+      <div id="quiz-list" class="quiz-grid"></div>
+      <div class="catalog-more">
+        <button id="show-more" class="button button-secondary" type="button">Afficher plus</button>
+      </div>
+    </section>
+  </template>
+
+  <template id="card-template">
+    <a class="quiz-card">
+      <div class="card-top">
+        <span class="card-icon" aria-hidden="true"></span>
+        <span class="card-category"></span>
+      </div>
+      <h3 class="card-title"></h3>
+      <div class="card-bottom"><span class="card-meta"></span><span class="card-arrow" aria-hidden="true">↗</span></div>
+    </a>
+  </template>
+
+  <template id="quiz-template">
+    <div class="quiz-view">
+      <a class="back-link" href="#catalogue"><span aria-hidden="true">←</span> Tous les quiz</a>
+      <div class="quiz-layout">
+        <aside class="quiz-sidebar">
+          <p class="eyebrow" id="quiz-category"></p>
+          <h1 id="quiz-title"></h1>
+          <p class="progress-label" id="progress-label"></p>
+          <progress id="quiz-progress" value="0" aria-labelledby="progress-label"></progress>
+          <div class="progress-grid" id="progress-grid" aria-hidden="true"></div>
+        </aside>
+        <section class="question-panel" aria-labelledby="question-title">
+          <p class="eyebrow" id="question-number"></p>
+          <h2 id="question-title" tabindex="-1"></h2>
+          <form id="answer-form">
+            <fieldset>
+              <legend class="sr-only">Choisis une réponse</legend>
+              <div id="options" class="options"></div>
+            </fieldset>
+            <div class="feedback" id="feedback" tabindex="-1" hidden>
+              <h3 id="feedback-title"></h3>
+              <p id="feedback-text"></p>
+            </div>
+            <div class="question-actions">
+              <button id="validate" class="button button-primary" type="submit" disabled>Valider la réponse</button>
+              <button id="next-question" class="button button-primary" type="button" hidden>Question suivante</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </template>
+
+  <template id="option-template">
+    <label class="option">
+      <input class="sr-only" type="radio" name="answer" required>
+      <span class="option-letter" aria-hidden="true"></span>
+      <span class="option-text"></span>
+      <span class="option-status"></span>
+    </label>
+  </template>
+
+  <template id="result-template">
+    <div class="quiz-view results">
+      <a class="back-link" href="#catalogue"><span aria-hidden="true">←</span> Tous les quiz</a>
+      <section class="result-panel" aria-labelledby="result-title">
+        <p id="result-quiz" class="eyebrow"></p>
+        <h1 id="result-title" tabindex="-1">Quiz terminé !</h1>
+        <p class="score" id="score"></p>
+        <p id="score-text"></p>
+        <div class="result-actions">
+          <a class="button button-primary" href="#catalogue">Choisir un autre quiz</a>
+          <button class="button button-secondary" id="retry-quiz" type="button">Rejouer ce quiz</button>
+        </div>
+      </section>
+      <section class="review" aria-labelledby="review-title">
+        <h2 id="review-title">Corrigé du quiz</h2>
+        <div id="review-list"></div>
+      </section>
+    </div>
+  </template>
+</body>
+</html>
