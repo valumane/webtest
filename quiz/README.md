@@ -2,7 +2,7 @@
 
 [Jouer à tous les quiz sur GitHub Pages](https://valumane.github.io/webtest/).
 
-Chaque PDF contient 25 QCM, avec une seule bonne réponse par question. Vise 15 minutes par quiz. Les questions sont aux pages 1 à 3, le corrigé expliqué aux pages 4 et 5.
+Chaque question admet une seule bonne réponse. Vise 15 minutes par quiz. Le corrigé expliqué suit les questions.
 
 | Quiz | Thème |
 | --- | --- |
@@ -14,7 +14,7 @@ Chaque PDF contient 25 QCM, avec une seule bonne réponse par question. Vise 15 
 
 ## Série supplémentaire
 
-[100 quiz mixtes de 25 questions](serie-100/README.md) · [Télécharger les 100 PDF en ZIP](100-quiz-web.zip).
+[100 quiz mixtes de 19 à 23 questions](serie-100/README.md) · [Télécharger les 100 PDF en ZIP](100-quiz-web.zip).
 
 [300 questions supplémentaires · Quiz 101 à 112](serie-300-questions/README.md) · [Télécharger les PDF en ZIP](300-questions-web.zip).
 

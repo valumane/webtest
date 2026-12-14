@@ -16,10 +16,10 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 4318 >>
+<< /Length 3883 >>
 stream
 BT /F2 10 Tf 0.08 0.35 0.38 rg 1 0 0 1 48 795 Tm (WEB  /  QUIZ 042  /  QUESTIONS) Tj ET
-BT /F2 25 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 762 Tm (25 questions pour réviser) Tj ET
+BT /F2 25 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 762 Tm (22 questions pour réviser) Tj ET
 BT /F1 11 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 736 Tm (15 minutes · Une seule bonne réponse par question) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 518 40 Tm (1 / 5) Tj ET
 BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 705 Tm (01. Une fiche a un prix initial de 103 €. Que vaut prix après let prix = 103; prix -=) Tj ET
@@ -61,125 +61,110 @@ BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 236 Tm (08. Quel résultat donne [50, 3
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 224 Tm (A.  [56]) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 212 Tm (B.  [50, 3, 56]) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 200 Tm (C.  [50, 56]) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 181 Tm (09. Sur une page de livres, quelle règle adapte la grille quand le viewport devient) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 169 Tm (plus étroit que 786px ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 157 Tm (A.  @media) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 145 Tm (B.  @font-face) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 133 Tm (C.  @keyframes) Tj ET
 endstream
 endobj
 7 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 3875 >>
+<< /Length 3359 >>
 stream
 BT /F2 10 Tf 0.08 0.35 0.38 rg 1 0 0 1 48 795 Tm (WEB  /  QUIZ 042  /  QUESTIONS) Tj ET
-BT /F2 25 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 762 Tm (25 questions pour réviser) Tj ET
+BT /F2 25 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 762 Tm (22 questions pour réviser) Tj ET
 BT /F1 11 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 736 Tm (15 minutes · Une seule bonne réponse par question) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 518 40 Tm (2 / 5) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 705 Tm (10. La requête DELETE WHERE id = ? reçoit "livres-042" et renvoie changes = 0. Combien) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 693 Tm (de lignes ont été supprimées ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 681 Tm (A.  0) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 669 Tm (B.  2) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 657 Tm (C.  1) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 638 Tm (11. Combien d’éléments renvoie [50, 3, 56].filter\(x => x < 56\) ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 626 Tm (A.  2) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 614 Tm (B.  1) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 602 Tm (C.  3) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 583 Tm (12. Deux composants frères affichent les livres. Où placer la liste s’ils doivent la) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 571 Tm (modifier ensemble ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 559 Tm (A.  Dans un sélecteur CSS) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 547 Tm (B.  Dans deux copies d’état déconnectées) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 535 Tm (C.  Dans le parent commun) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 516 Tm (13. Une grille affiche 4 lignes complètes de 4 cartes et contient 50 cartes en tout.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 504 Tm (Combien de cartes restent à afficher si 16 cartes sont déjà à l’écran ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 492 Tm (A.  66) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 480 Tm (B.  34) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 468 Tm (C.  50) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 449 Tm (14. Une liste React de 50 éléments reçoit 3 nouveaux éléments. On appelle setItems\(old) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 705 Tm (09. Sur une page de livres, quelle règle adapte la grille quand le viewport devient) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 693 Tm (plus étroit que 786px ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 681 Tm (A.  @media) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 669 Tm (B.  @font-face) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 657 Tm (C.  @keyframes) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 638 Tm (10. La requête DELETE WHERE id = ? reçoit "livres-042" et renvoie changes = 0. Combien) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 626 Tm (de lignes ont été supprimées ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 614 Tm (A.  0) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 602 Tm (B.  2) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 590 Tm (C.  1) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 571 Tm (11. Combien d’éléments renvoie [50, 3, 56].filter\(x => x < 56\) ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 559 Tm (A.  2) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 547 Tm (B.  1) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 535 Tm (C.  3) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 516 Tm (12. Deux composants frères affichent les livres. Où placer la liste s’ils doivent la) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 504 Tm (modifier ensemble ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 492 Tm (A.  Dans un sélecteur CSS) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 480 Tm (B.  Dans deux copies d’état déconnectées) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 468 Tm (C.  Dans le parent commun) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 449 Tm (13. Une liste React de 50 éléments reçoit 3 nouveaux éléments. On appelle setItems\(old) Tj ET
 BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 437 Tm (=> [...old, ...nouveaux]\). Quelle longueur attend-on ?) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 425 Tm (A.  50) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 413 Tm (B.  150) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 401 Tm (C.  53) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 382 Tm (15. localStorage contient la chaîne "50" pour la clé "livres-042". Quel résultat donne) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 382 Tm (14. localStorage contient la chaîne "50" pour la clé "livres-042". Quel résultat donne) Tj ET
 BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 370 Tm (Number\(localStorage.getItem\("livres-042"\)\) + 3 ?) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 358 Tm (A.  La chaîne "503") Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 346 Tm (B.  47) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 334 Tm (C.  53) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 315 Tm (16. Une carte de livres déclare width: 286px, un padding de 8px et une bordure de 2px) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 315 Tm (15. Une carte de livres déclare width: 286px, un padding de 8px et une bordure de 2px) Tj ET
 BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 303 Tm (de chaque côté. Quelle est sa largeur avec content-box ?) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 291 Tm (A.  296px) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 279 Tm (B.  286px) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 267 Tm (C.  306px) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 248 Tm (17. Le service livres-042 tourne sur 3 instances. On ajoute 4 instances de même taille.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 236 Tm (Quelle stratégie et quel total ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 224 Tm (A.  Scale-out, 7 instances) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 212 Tm (B.  Scale-out, 8 instances) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 200 Tm (C.  Scale-up, 7 instances) Tj ET
 endstream
 endobj
 9 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 4091 >>
+<< /Length 3571 >>
 stream
 BT /F2 10 Tf 0.08 0.35 0.38 rg 1 0 0 1 48 795 Tm (WEB  /  QUIZ 042  /  QUESTIONS) Tj ET
-BT /F2 25 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 762 Tm (25 questions pour réviser) Tj ET
+BT /F2 25 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 762 Tm (22 questions pour réviser) Tj ET
 BT /F1 11 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 736 Tm (15 minutes · Une seule bonne réponse par question) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 518 40 Tm (3 / 5) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 705 Tm (18. Le 42e formulaire envoie un JSON lisible mais il manque le nom obligatoire. Quel) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 693 Tm (statut du contrat TODO correspond ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 681 Tm (A.  201 Created) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 669 Tm (B.  400 Bad Request) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 657 Tm (C.  404 Not Found) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 638 Tm (19. Le champ de recherche de livres a id="livres-042". Quel attribut du label rend le) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 626 Tm (texte cliquable ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 614 Tm (A.  for="livres-042") Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 602 Tm (B.  href="livres-042") Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 590 Tm (C.  name="livres-042") Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 571 Tm (20. Un formulaire contient name="recherche" et id="livres-042". Quelle clé sert pour) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 559 Tm (FormData ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 547 Tm (A.  recherche) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 535 Tm (B.  formulaire) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 523 Tm (C.  livres-042) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 504 Tm (21. La liste livres est triée du plus récent au plus ancien. Quel champ utiliser comme) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 492 Tm (key si l’ordre change ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 480 Tm (A.  L’identifiant stable de chaque ligne) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 468 Tm (B.  La position dans le tableau) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 456 Tm (C.  Le nombre total de résultats) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 437 Tm (22. Le front est sur http://localhost:4042. L’API est sur http://localhost:4043. Qu’en) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 705 Tm (16. Le service livres-042 tourne sur 3 instances. On ajoute 4 instances de même taille.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 693 Tm (Quelle stratégie et quel total ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 681 Tm (A.  Scale-out, 7 instances) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 669 Tm (B.  Scale-out, 8 instances) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 657 Tm (C.  Scale-up, 7 instances) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 638 Tm (17. Le 42e formulaire envoie un JSON lisible mais il manque le nom obligatoire. Quel) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 626 Tm (statut du contrat TODO correspond ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 614 Tm (A.  201 Created) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 602 Tm (B.  400 Bad Request) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 590 Tm (C.  404 Not Found) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 571 Tm (18. Le champ de recherche de livres a id="livres-042". Quel attribut du label rend le) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 559 Tm (texte cliquable ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 547 Tm (A.  for="livres-042") Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 535 Tm (B.  href="livres-042") Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 523 Tm (C.  name="livres-042") Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 504 Tm (19. Un formulaire contient name="recherche" et id="livres-042". Quelle clé sert pour) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 492 Tm (FormData ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 480 Tm (A.  recherche) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 468 Tm (B.  formulaire) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 456 Tm (C.  livres-042) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 437 Tm (20. Le front est sur http://localhost:4042. L’API est sur http://localhost:4043. Qu’en) Tj ET
 BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 425 Tm (déduire ?) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 413 Tm (A.  Elles sont identiques car localhost est commun) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 401 Tm (B.  Le protocole a changé) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 389 Tm (C.  Les origines diffèrent par le port) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 370 Tm (23. Express monte un routeur avec app.use\("/api/v3", router\). Il déclare) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 358 Tm (router.get\("/livres/:id"\). Quel GET cible l’élément livres-042 ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 346 Tm (A.  /api/v3/livres/livres-042) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 334 Tm (B.  /livres/livres-042) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 322 Tm (C.  /api/v3/livres-042) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 303 Tm (24. La session du compte livres-042 expire à 13 h. Quelle réponse API correspond en) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 291 Tm (général à une requête reçue à 14 h sans autre preuve ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 279 Tm (A.  304 Not Modified) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 267 Tm (B.  201 Created) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 255 Tm (C.  401 Unauthorized) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 236 Tm (25. SQLite exécute WHERE quantite >= 94. Parmi 93, 94 et 95, quelles valeurs passent le) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 224 Tm (filtre ?) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 212 Tm (A.  95 uniquement) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 200 Tm (B.  94 et 95) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 188 Tm (C.  93 et 94) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 370 Tm (21. La session du compte livres-042 expire à 13 h. Quelle réponse API correspond en) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 358 Tm (général à une requête reçue à 14 h sans autre preuve ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 346 Tm (A.  304 Not Modified) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 334 Tm (B.  201 Created) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 322 Tm (C.  401 Unauthorized) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 303 Tm (22. SQLite exécute WHERE quantite >= 94. Parmi 93, 94 et 95, quelles valeurs passent le) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 291 Tm (filtre ?) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 279 Tm (A.  95 uniquement) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 267 Tm (B.  94 et 95) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 64 255 Tm (C.  93 et 94) Tj ET
 endstream
 endobj
 11 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
-<< /Length 3148 >>
+<< /Length 2631 >>
 stream
 BT /F2 10 Tf 0.08 0.35 0.38 rg 1 0 0 1 48 795 Tm (WEB  /  QUIZ 042  /  CORRIGÉ) Tj ET
 BT /F2 25 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 762 Tm (Réponses expliquées) Tj ET
-BT /F1 11 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 736 Tm (1 point par bonne réponse · Total sur 25) Tj ET
+BT /F1 11 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 736 Tm (1 point par bonne réponse · Total sur 22) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 518 40 Tm (4 / 5) Tj ET
 BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 705 Tm (01. B  100 €) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 693 Tm (L’opérateur -= soustrait la valeur de droite, puis affecte le résultat à la variable.) Tj ET
@@ -203,51 +188,43 @@ BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 426 Tm (10. A  0) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 414 Tm (changes indique le nombre de lignes modifiées par la commande exécutée.) Tj ET
 BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 395 Tm (11. A  2) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 383 Tm (Les éléments 50 et 3 satisfont le test strict. 56 est égal au seuil, donc il est exclu.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 364 Tm (12. C  Dans le parent commun) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 352 Tm (Le parent partage la même liste et transmet les actions à ses enfants.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 333 Tm (13. B  34) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 321 Tm (Multiplie le nombre de lignes par le nombre de colonnes. Si la question demande un reste,) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 309 Tm (soustrais ce produit du total.) Tj ET
 endstream
 endobj
 13 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
 endobj
 14 0 obj
-<< /Length 3228 >>
+<< /Length 2891 >>
 stream
 BT /F2 10 Tf 0.08 0.35 0.38 rg 1 0 0 1 48 795 Tm (WEB  /  QUIZ 042  /  CORRIGÉ) Tj ET
 BT /F2 25 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 762 Tm (Réponses expliquées) Tj ET
-BT /F1 11 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 736 Tm (1 point par bonne réponse · Total sur 25) Tj ET
+BT /F1 11 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 736 Tm (1 point par bonne réponse · Total sur 22) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 518 40 Tm (5 / 5) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 705 Tm (14. C  53) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 693 Tm (L’opérateur ... développe les anciens éléments et les nouveaux dans un nouveau tableau.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 674 Tm (15. C  53) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 662 Tm (Number convertit le texte en nombre avant l’addition avec 3.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 643 Tm (16. C  306px) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 631 Tm (Avec content-box, il faut ajouter le padding et la bordure de chacun des deux côtés.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 612 Tm (17. A  Scale-out, 7 instances) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 600 Tm (Ajouter des instances est une mise à l’échelle horizontale. On additionne le nombre ancien) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 588 Tm (et le nombre ajouté.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 569 Tm (18. B  400 Bad Request) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 557 Tm (La requête atteint la route, mais les données ne satisfont pas la validation.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 538 Tm (19. A  for="livres-042") Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 526 Tm (Le for du label doit correspondre exactement à l’id livres-042.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 507 Tm (20. A  recherche) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 495 Tm (FormData utilise le nom du champ. L’id sert notamment aux sélecteurs et aux associations de) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 483 Tm (libellé.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 464 Tm (21. A  L’identifiant stable de chaque ligne) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 452 Tm (L’identifiant reste associé à la même donnée après un tri, contrairement à la position.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 433 Tm (22. C  Les origines diffèrent par le port) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 705 Tm (12. C  Dans le parent commun) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 693 Tm (Le parent partage la même liste et transmet les actions à ses enfants.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 674 Tm (13. C  53) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 662 Tm (L’opérateur ... développe les anciens éléments et les nouveaux dans un nouveau tableau.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 643 Tm (14. C  53) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 631 Tm (Number convertit le texte en nombre avant l’addition avec 3.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 612 Tm (15. C  306px) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 600 Tm (Avec content-box, il faut ajouter le padding et la bordure de chacun des deux côtés.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 581 Tm (16. A  Scale-out, 7 instances) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 569 Tm (Ajouter des instances est une mise à l’échelle horizontale. On additionne le nombre ancien) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 557 Tm (et le nombre ajouté.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 538 Tm (17. B  400 Bad Request) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 526 Tm (La requête atteint la route, mais les données ne satisfont pas la validation.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 507 Tm (18. A  for="livres-042") Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 495 Tm (Le for du label doit correspondre exactement à l’id livres-042.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 476 Tm (19. A  recherche) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 464 Tm (FormData utilise le nom du champ. L’id sert notamment aux sélecteurs et aux associations de) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 452 Tm (libellé.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 433 Tm (20. C  Les origines diffèrent par le port) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 421 Tm (L’origine tient compte du protocole, de l’hôte et du port. Une requête directe peut donc) Tj ET
 BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 409 Tm (être soumise à CORS.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 390 Tm (23. A  /api/v3/livres/livres-042) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 378 Tm (Le chemin final combine le préfixe du montage, le chemin de la route et la valeur de) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 366 Tm (l’identifiant.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 347 Tm (24. C  401 Unauthorized) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 335 Tm (Après expiration, la requête ne possède plus de preuve valable.) Tj ET
-BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 316 Tm (25. B  94 et 95) Tj ET
-BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 304 Tm (Le symbole >= signifie supérieur ou égal. La valeur seuil est incluse.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 390 Tm (21. C  401 Unauthorized) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 378 Tm (Après expiration, la requête ne possède plus de preuve valable.) Tj ET
+BT /F2 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 48 359 Tm (22. B  94 et 95) Tj ET
+BT /F1 10 Tf 0.09 0.16 0.23 rg 1 0 0 1 57 347 Tm (Le symbole >= signifie supérieur ou égal. La valeur seuil est incluse.) Tj ET
 endstream
 endobj
 xref
@@ -259,16 +236,16 @@ xref
 0000000244 00000 n 
 0000000346 00000 n 
 0000000482 00000 n 
-0000004851 00000 n 
-0000004987 00000 n 
-0000008913 00000 n 
-0000009050 00000 n 
-0000013193 00000 n 
-0000013331 00000 n 
-0000016531 00000 n 
-0000016669 00000 n 
+0000004417 00000 n 
+0000004553 00000 n 
+0000007964 00000 n 
+0000008101 00000 n 
+0000011725 00000 n 
+0000011863 00000 n 
+0000014547 00000 n 
+0000014685 00000 n 
 trailer
 << /Size 15 /Root 1 0 R >>
 startxref
-19949
+17629
 %%EOF

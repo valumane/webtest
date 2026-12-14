@@ -1,6 +1,6 @@
 # 100 quiz de révision web
 
-Chaque PDF contient 25 questions inédites dans leur combinaison, avec des variantes de scénarios et de données. Choisis une seule réponse par question. Le corrigé expliqué commence page 4. Tu peux viser 15 minutes par quiz.
+Chaque PDF contient de 19 à 23 questions, avec des variantes de scénarios et de données. Choisis une seule réponse par question. Le corrigé expliqué commence page 4. Tu peux viser 15 minutes par quiz.
 
 Chaque quiz mélange HTML/CSS/DOM, JavaScript, HTTP/Express, React/SQLite et identité/architecture.
 

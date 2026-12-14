@@ -32,7 +32,7 @@ function create(tag, className, value) {
 }
 
 function storageKey(quiz) {
-  return `quiz-web:v1:${quiz.id}`;
+  return `quiz-web:v2:${quiz.id}`;
 }
 
 function attemptFor(quiz) {
@@ -40,7 +40,18 @@ function attemptFor(quiz) {
   const total = quiz.questions.length;
   let saved;
   try {
-    saved = JSON.parse(localStorage.getItem(storageKey(quiz)));
+    const stored = localStorage.getItem(storageKey(quiz));
+    saved = JSON.parse(stored ?? localStorage.getItem(`quiz-web:v1:${quiz.id}`));
+    if (stored === null && Array.isArray(saved?.answers)) {
+      const { legacyQuestionIndexes } = quiz;
+      const { answers, index } = saved;
+      saved.answers = legacyQuestionIndexes
+        ? legacyQuestionIndexes.filter((position) => position < answers.length).map((position) => answers[position])
+        : answers.slice(0, total);
+      if (legacyQuestionIndexes && Number.isInteger(index) && index >= 0) {
+        saved.index = legacyQuestionIndexes.filter((position) => position < index).length;
+      }
+    }
   } catch {
     // Keep the site playable when browser storage is unavailable.
   }

@@ -42,6 +42,7 @@ def read_quizzes(source):
     for heading, content in zip(sections[::2], sections[1::2]):
         quiz_id, title, group, subtitle = quiz_info(heading)
         questions = []
+        legacy_indexes = []
         for block in content.strip().split("\n\n"):
             match = QUESTION.fullmatch(block)
             if not match:
@@ -53,6 +54,7 @@ def read_quizzes(source):
             if question_id in seen or options[correct] != answer:
                 raise ValueError(f"Identifiant dupliqué ou corrigé incohérent : {question_id}")
             seen.add(question_id)
+            legacy_indexes.append(int(question_id.rsplit("-", 1)[1]) - 1)
             questions.append({
                 "prompt": prompt,
                 "options": options,
@@ -60,13 +62,16 @@ def read_quizzes(source):
                 "explanation": explanation,
             })
 
-        quizzes.append({
+        quiz = {
             "id": quiz_id,
             "title": title,
             "group": group,
             "subtitle": subtitle,
             "questions": questions,
-        })
+        }
+        if legacy_indexes != list(range(len(questions))):
+            quiz["legacyQuestionIndexes"] = legacy_indexes
+        quizzes.append(quiz)
 
     if not quizzes or len({quiz["id"] for quiz in quizzes}) != len(quizzes):
         raise ValueError("Le catalogue est vide ou contient des quiz dupliqués.")
