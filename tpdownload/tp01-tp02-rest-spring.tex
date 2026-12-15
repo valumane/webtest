@@ -1,0 +1,239 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=21mm]{geometry}
+\usepackage{array,booktabs,tabularx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{bleu}{HTML}{174368}
+\definecolor{texte}{HTML}{182636}
+\definecolor{fondcode}{HTML}{F1F5F9}
+\definecolor{bordcode}{HTML}{C8D6E4}
+
+\color{texte}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+
+\lstdefinestyle{code}{
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{bleu}\bfseries,
+  backgroundcolor=\color{fondcode},
+  rulecolor=\color{bordcode},
+  frame=single,
+  framesep=6pt,
+  xleftmargin=7pt,
+  xrightmargin=7pt,
+  aboveskip=9pt,
+  belowskip=9pt,
+  columns=fullflexible,
+  keepspaces=true,
+  breaklines=true,
+  showstringspaces=false
+}
+\lstset{style=code}
+
+\begin{document}
+
+{\large\color{bleu}\textbf{Architecture des applications web}}\par
+{\LARGE\bfseries TP 01 et 02 -- API REST avec Spring Boot}\par
+
+\section*{TP 01 -- Renvoyer et afficher un message}
+
+\subsection*{Le contrôleur Spring}
+
+Le fichier \texttt{LDController.java} contient la route. \texttt{@RestController} indique que la méthode renvoie des données dans la réponse HTTP. \texttt{@GetMapping} fixe à la fois la méthode HTTP \texttt{GET} et le chemin \texttt{/api/message}.
+
+\begin{lstlisting}[language=Java]
+@RestController
+public class LDController {
+    @GetMapping("/api/message")
+    public String message() {
+        return "ma chaine de caractere";
+    }
+}
+\end{lstlisting}
+
+Spring renvoie \texttt{200 OK} avec le texte dans le corps de la réponse. Le nom Java \texttt{message()} peut changer. Le chemin de la route vient de l'annotation.
+
+\subsection*{Le bouton React}
+
+\begin{lstlisting}
+import { useState } from "react";
+
+export default function App({ message }) {
+    const [valeur, setValeur] = useState("");
+
+    const chargerData = () => {
+        fetch("/api/message")
+            .then(res => res.text())
+            .then(texte => setValeur(texte));
+    };
+
+    return (
+        <div>
+            <div>{message}</div>
+            <div>{valeur}</div>
+            <button onClick={chargerData}>Charger</button>
+        </div>
+    );
+}
+\end{lstlisting}
+
+Le clic lance le \texttt{GET}. \texttt{res.text()} lit la réponse. \texttt{setValeur(texte)} met à jour l'état, puis React affiche le nouveau contenu dans \texttt{\{valeur\}}. Le \texttt{return} du composant contient le JSX à afficher.
+
+\textbf{Vérification.} Spring sert \url{http://localhost:8080/api/message}. L'interface et le bouton sont sur \url{http://localhost:5173/}. Le proxy Vite transmet les appels commençant par \texttt{/api} à Spring.
+
+\newpage
+
+\section*{TP 02 -- Lire les tirages stockés en mémoire}
+
+Le TP 02 utilise des groupes et des sujets. \texttt{Context.java} garde les attributions dans une \texttt{Map<Integer, Integer>}. La clé est l'identifiant du \textbf{sujet}. La valeur est l'identifiant du \textbf{groupe}, ou \texttt{null} si le sujet est libre.
+
+\begin{lstlisting}[language=Java]
+tirages.put(1, 8);
+tirages.put(4, null);
+\end{lstlisting}
+
+Le sujet 1 est attribué au groupe 8. Le sujet 4 est libre. Les données vivent en mémoire dans le processus Spring. Le redémarrage recharge les attributions initiales de \texttt{Context}.
+
+\subsection*{Le contrat de l'API}
+
+\begin{tabularx}{\textwidth}{@{}>{\ttfamily}l X@{}}
+\toprule
+\normalfont\textbf{Requête} & \textbf{Effet} \\
+\midrule
+GET /api/tirages & Lit les attributions et renvoie la liste au format JSON. \\
+POST /api/tirages & Choisit un sujet libre et l'attribue au prochain groupe. \\
+\bottomrule
+\end{tabularx}
+
+Spring choisit le contrôleur à partir du couple \textbf{méthode HTTP et chemin}. Le TP utilise donc la même URL pour lire les tirages et pour en effectuer un.
+
+\subsection*{Ce que fait le GET}
+
+La méthode dans \texttt{LDController.java} est déclarée ainsi. Le corps est abrégé ici.
+
+\begin{lstlisting}[language=Java]
+@GetMapping("/api/tirages")
+public List<GroupeSujet> tirages() {
+    Map<Integer, Integer> tirages = context.tirages();
+    // Construire puis renvoyer la liste des GroupeSujet.
+}
+\end{lstlisting}
+
+\begin{enumerate}
+  \item Lire les associations dans \texttt{context.tirages()}.
+  \item Pour chaque numéro de sujet, chercher le sujet et son groupe, puis construire un objet \texttt{GroupeSujet}.
+  \item Renvoyer la liste. Spring la sérialise en JSON. Pour cette réponse, React peut utiliser \texttt{res.json()}.
+\end{enumerate}
+
+Extrait du JSON, avec les libellés omis.
+
+\begin{lstlisting}
+[
+  { "groupe": { "id": 8 }, "sujet": { "id": 1 } },
+  { "groupe": { "id": null }, "sujet": { "id": 4 } }
+]
+\end{lstlisting}
+
+\textbf{Vérification.} Au démarrage, le \texttt{GET} renvoie 20 sujets. Dans la réponse, repère le groupe associé au sujet 2, puis le sujet 4 et son identifiant de groupe \texttt{null}.
+
+\newpage
+
+\section*{TP 02 -- Attribuer un sujet avec POST}
+
+La méthode \texttt{addTirage()} commence par repérer les sujets libres, puis en choisit un et l'attribue. Le contrôleur du TP choisit lui-même le groupe et le sujet. L'appel ne demande donc aucun corps JSON.
+
+\subsection*{Les étapes du tirage}
+
+\begin{enumerate}
+  \item Lire la \texttt{Map} des tirages depuis \texttt{Context}.
+  \item Relever les clés dont la valeur vaut \texttt{null}. Le TP utilise un \texttt{stream}, mais une boucle permet d'exprimer la même opération.
+  \item Gérer le cas où aucun sujet ne reste. Cette version du TP renvoie \texttt{423}.
+  \item Choisir un sujet dans la liste des sujets libres et enregistrer l'attribution dans \texttt{Context}.
+\end{enumerate}
+
+Voici la partie qui repère les sujets libres, écrite avec une boucle.
+
+\begin{lstlisting}[language=Java]
+List<Integer> disponibles = new ArrayList<>();
+for (Map.Entry<Integer, Integer> entree : tirages.entrySet()) {
+    if (entree.getValue() == null) {
+        disponibles.add(entree.getKey());
+    }
+}
+\end{lstlisting}
+
+Ensuite, \texttt{context.addTirage(sujet, idGroupe)} remplace la valeur \texttt{null} par le numéro de groupe. Le prochain \texttt{GET} permet d'observer la modification.
+
+\subsection*{Essai rapide}
+
+Dans la session de révision, le serveur du TP 02 utilise le port \texttt{8082}. Lance les trois commandes dans cet ordre. Sur un démarrage classique avec Maven et le port par défaut, adapte l'adresse à \texttt{8080}.
+
+\begin{lstlisting}
+curl http://localhost:8082/api/tirages
+curl -i -X POST http://localhost:8082/api/tirages
+curl http://localhost:8082/api/tirages
+\end{lstlisting}
+
+Compare les deux listes. Si un sujet libre a été attribué, son \texttt{groupe.id} passe de \texttt{null} à un entier. Le nombre d'entrées reste le même.
+
+\subsection*{Questions pour l'écrit}
+
+\begin{enumerate}
+  \item Quelle annotation relie \texttt{GET /api/message} à une méthode Java ?
+  \item Quand utiliser \texttt{res.text()} et quand utiliser \texttt{res.json()} ?
+  \item Que représente \lstinline|tirages.put(4, null)| ?
+  \item Quel résultat lis-tu avec le \texttt{GET} après un \texttt{POST} réussi, puis après un redémarrage ?
+\end{enumerate}
+
+\newpage
+
+\section*{Sujet blanc sur papier -- Réservations de salles}
+
+Sujet d'entraînement inspiré du CC blanc Bibliothèque et du TP noté Gestionnaire de tâches. Il reprend le filtrage, la validation et les codes HTTP de ces exercices, dans un contrôleur Spring Boot.
+
+\subsection*{Énoncé}
+
+Écris le contrôleur REST d'une application de réservation de salles. L'entité \texttt{Reservation} est fournie avec les champs \texttt{id} (\texttt{Long}), \texttt{salle}, \texttt{reservePar} et \texttt{statut}. Le repository \texttt{ReservationRepository} étend \lstinline|JpaRepository<Reservation, Long>| et fournit \texttt{findByStatut(String statut)}. Le constructeur, les accesseurs et les annotations JPA sont fournis.
+
+Une réservation est créée avec le statut \texttt{ACTIVE}. Elle peut ensuite passer à \texttt{ANNULEE}. L'identifiant est généré lors de l'enregistrement. À la création, le corps de la requête contient uniquement les deux champs suivants, qui sont obligatoires et doivent contenir du texte après suppression des espaces autour de la valeur.
+
+\begin{lstlisting}
+{ "salle": "B204", "reservePar": "Alex" }
+\end{lstlisting}
+
+\subsection*{Routes à écrire}
+
+\begin{tabularx}{\textwidth}{@{}p{0.51\textwidth} X@{}}
+\toprule
+\textbf{Requête} & \textbf{Réponse attendue} \\
+\midrule
+\texttt{GET /api/reservations} & \texttt{200} et la liste avec \texttt{id}, \texttt{salle} et \texttt{statut}. Si \texttt{?statut=} est présent, filtrer sur ce statut. Renvoyer \texttt{400} pour un statut inconnu. \\
+\addlinespace
+\texttt{GET /api/reservations/\{id\}} & \texttt{200} avec la réservation, ou \texttt{404}. \\
+\addlinespace
+\texttt{POST /api/reservations} & \texttt{201} avec la réservation créée, ou \texttt{400} si les champs sont invalides. \\
+\addlinespace
+\texttt{PATCH /api/reservations/\{id\}/annulation} & \texttt{200} avec la réservation passée à \texttt{ANNULEE}, ou \texttt{404}. \\
+\addlinespace
+\texttt{DELETE /api/reservations/\{id\}} & \texttt{204} avec un corps vide, ou \texttt{404}. \\
+\bottomrule
+\end{tabularx}
+
+\subsection*{Ce qui doit apparaître dans ta copie}
+
+\begin{enumerate}
+  \item La classe \texttt{@RestController}, le préfixe commun \texttt{/api/reservations} et l'injection du repository par le constructeur.
+  \item Le paramètre de filtre lu avec \texttt{@RequestParam}, l'identifiant lu avec \texttt{@PathVariable} et le JSON lu avec \texttt{@RequestBody}.
+  \item Les appels au repository et les réponses HTTP. Utilise \texttt{ResponseEntity} pour le statut et le corps.
+\end{enumerate}
+
+Concentre-toi sur le contrôleur. Vérifie que le \texttt{POST} valide les champs avant l'enregistrement et que le \texttt{DELETE} réussi renvoie bien une réponse vide.
+
+\end{document}

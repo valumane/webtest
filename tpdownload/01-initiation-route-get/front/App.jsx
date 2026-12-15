@@ -1,7 +1,6 @@
-import {useEffect, useState} from "react";
+import { useState } from "react";
 
-export default ({message})=>{
-
+export default({message})=>{
     const [valeur, setValeur] = useState("");
 
     const chargerData = ()=>{
@@ -12,14 +11,13 @@ export default ({message})=>{
             })
     }
 
-    useEffect(() => {
-    }, []);
+        return ( 
+            <div>
+            <div>{message}</div>
+            <div>{valeur}</div>
+                <button onClick={chargerData}>Chargerdata</button>
+            </div>
+        )
+    
 
-    return (
-        <div>
-        <div>{message}</div>
-        <div>{valeur}</div>
-            <button onClick={chargerData}>Charger</button>
-        </div>
-            )
 }

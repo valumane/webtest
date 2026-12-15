@@ -15,3 +15,7 @@ Chaque dossier contient un énoncé reconstitué à partir des sources de son ar
 Pour comparer les deux formes de stockage, ouvre `src/main/java/fr/kb/tp/tp1/controller/LDController.java` dans les projets 02 et 03. Les deux exposent `/api/tirages`.
 
 Le [TP autonome de tirage avec Thymeleaf](../tp/spring/tp-tirage-springboot/README.md) utilise `/api/tirage` au singulier pour le groupe connecté.
+
+## Sujet blanc Spring Boot
+
+Le [projet étudiant Réservations de salles](06-sujet-blanc-reservations-spring/README.md) contient l’énoncé et un contrôleur REST à compléter. Il est aussi disponible en [archive ZIP](etudiant-reservations-spring.zip).
