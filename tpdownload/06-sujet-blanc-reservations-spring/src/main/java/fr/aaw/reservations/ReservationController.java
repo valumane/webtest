@@ -1,6 +1,9 @@
 package fr.aaw.reservations;
 
+import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
+
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
@@ -23,36 +26,85 @@ public class ReservationController {
     }
 
     @GetMapping
-    public ResponseEntity<List<ResumeReservation>> lister(@RequestParam(required = false) String statut) {
-        // TODO : valider le filtre éventuel, lire les réservations et construire les résumés.
-        return ResponseEntity.status(HttpStatus.NOT_IMPLEMENTED).build();
+    public ResponseEntity<List<ResumeReservation>> lister(
+            @RequestParam(required = false) String statut) {
+
+        List<Reservation> reservations;
+
+        if (statut == null) {
+            reservations = repository.findAll();
+        } else if ("ACTIVE".equals(statut) || "ANNULEE".equals(statut)) {
+            reservations = repository.findByStatut(statut);
+        } else {
+            return ResponseEntity.badRequest().build();
+        }
+
+        List<ResumeReservation> resumes = new ArrayList<>();
+        for (Reservation reservation : reservations) {
+            resumes.add(new ResumeReservation(
+                    reservation.getId(),
+                    reservation.getSalle(),
+                    reservation.getStatut()));
+        }
+
+        return ResponseEntity.ok(resumes);
     }
 
     @GetMapping("/{id}")
     public ResponseEntity<Reservation> consulter(@PathVariable Long id) {
-        // TODO : chercher la réservation demandée et gérer le cas où elle est introuvable.
-        return ResponseEntity.status(HttpStatus.NOT_IMPLEMENTED).build();
+        Optional<Reservation> resultat = repository.findById(id);
+
+        if (resultat.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+
+        return ResponseEntity.ok(resultat.get());
     }
 
     @PostMapping
     public ResponseEntity<Reservation> creer(@RequestBody CreationReservation demande) {
-        // TODO : valider les deux champs, préparer la réservation ACTIVE et l'enregistrer.
-        return ResponseEntity.status(HttpStatus.NOT_IMPLEMENTED).build();
+        String salle = demande.salle();
+        String reservePar = demande.reservePar();
+
+        if (salle == null || reservePar == null) {
+            return ResponseEntity.badRequest().build();
+        }
+
+        Reservation reservation = new Reservation(salle, reservePar, "ACTIVE");
+
+        Reservation enregistree = repository.save(reservation);
+        return ResponseEntity.status(HttpStatus.CREATED).body(enregistree);
     }
 
     @PatchMapping("/{id}/annulation")
     public ResponseEntity<Reservation> annuler(@PathVariable Long id) {
-        // TODO : modifier le statut de la réservation existante et enregistrer le changement.
-        return ResponseEntity.status(HttpStatus.NOT_IMPLEMENTED).build();
+        Optional<Reservation> resultat = repository.findById(id);
+
+        if (resultat.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+
+        Reservation reservation = resultat.get();
+        reservation.setStatut("ANNULEE");
+
+        return ResponseEntity.ok(repository.save(reservation));
     }
 
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> supprimer(@PathVariable Long id) {
-        // TODO : supprimer la réservation existante et renvoyer le statut prévu par l'énoncé.
-        return ResponseEntity.status(HttpStatus.NOT_IMPLEMENTED).build();
+        Optional<Reservation> resultat = repository.findById(id);
+
+        if (resultat.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+
+        repository.delete(resultat.get());
+        return ResponseEntity.noContent().build();
     }
 
-    public record CreationReservation(String salle, String reservePar) { }
+    public record CreationReservation(String salle, String reservePar) {
+    }
 
-    public record ResumeReservation(Long id, String salle, String statut) { }
+    public record ResumeReservation(Long id, String salle, String statut) {
+    }
 }
